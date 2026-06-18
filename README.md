@@ -163,7 +163,7 @@ flutter run
 * Flutter Camera Plugin: [camera — pub.dev](https://pub.dev/packages/camera)
 * Flutter Video Player: [video_player — pub.dev](https://pub.dev/packages/video_player)
 
----
+
 
 ## License
 
